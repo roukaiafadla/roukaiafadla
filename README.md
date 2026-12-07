@@ -39,7 +39,7 @@ I am currently seeking a **research internship** in Embedded Systems, Edge AI, o
     </td>
     <td width="50%" valign="top">
       <h4> <a href="https://github.com/roukaiafadla/plantcare">PlantCare</a></h4>
-      End-to-end IoT irrigation system. ESP32 firmware samples soil and climate data, publishing JSON over MQTT. Engineered fail-safe local auto-watering logic and built the Node.js/MongoDB backend with a live WebSocket dashboard. <a href="https://plantcare-azure.vercel.app">Live demo</a>
+      End-to-end IoT irrigation system. ESP32 firmware samples soil and climate data, publishing JSON over MQTT. Engineered fail-safe local auto-watering logic and built the Node.js/MongoDB backend with a live WebSocket dashboard. 
       <br/><br/>
       <sub><b>ESP32 · MQTT · Node.js · WebSocket · MongoDB</b></sub>
     </td>
