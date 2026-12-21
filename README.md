@@ -1,105 +1,94 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:C48B80&height=180&section=header&text=Rekia%20Fadla&fontSize=48&fontColor=ffffff&animation=fadeIn" />
-</p>
+# Rekia Fadla
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=800&color=1F3A5F&center=true&vCenter=true&width=700&lines=Computer+Systems+Engineering+Student;Embedded+Systems+%7C+IoT+%7C+Edge+AI;Hardware-Software+Integration" />
-</p>
+Computer systems engineering student at ESI-SBA. I build small systems end to end: sensor, model, interface. I also design the interface.
 
-<p align="center">
-  <a href="https://rekia-fadla.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-rekia--fadla.netlify.app-1F3A5F?style=for-the-badge" /></a>
-  <a href="https://linkedin.com/in/fadla-rekia-375060336"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.behance.net/fadlarekia"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" /></a>
-  <a href="mailto:r.fadla@esi-sba.dz"><img src="https://img.shields.io/badge/Email-C48B80?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+Looking for a **research internship** in embedded systems, edge AI or applied machine learning, starting early 2027.
 
----
+[Portfolio](https://rekia-fadla.netlify.app/) · [LinkedIn](https://linkedin.com/in/fadla-rekia-375060336) · [Behance](https://www.behance.net/fadlarekia) · [r.fadla@esi-sba.dz](mailto:r.fadla@esi-sba.dz)
 
-### About Me
+<!--
+Optional banner, once you have designed one in Figma (1280 x 320 px, upload to assets/banner.png):
+<img src="assets/banner.png" alt="Rekia Fadla" width="100%">
+-->
 
-Final-year **Computer Systems Engineering** student at ESI-SBA. I am passionate about building systems where hardware, software, and AI work together. 
-
-My work focuses on **Embedded Systems, IoT, and Edge AI**. 
-
-Alongside my engineering work, I am a UI/UX and graphic designer, which allows me to build complete, user-friendly interfaces for my systems. 🎨 See my design portfolio on [Behance](https://www.behance.net/fadlarekia).
-
-I am currently seeking a **research internship** in Embedded Systems, Edge AI, or Applied Machine Learning starting in early 2027.
-
----
-
-###  Featured Engineering Projects
+## Selected work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4> <a href="https://github.com/roukaiafadla/tinyml-env-anomaly">TinyML Environmental Anomaly Detection</a></h4>
-      Designed an unsupervised autoencoder (101 parameters) to learn joint sensor behavior from DHT11 and PIR data. Implemented a full pipeline: ESP32 flash-logger (C++), Python (TensorFlow) training, and INT8 quantization to a highly compact <b>3.4 KB</b> model.
-      <br/><br/>
-      <sub><b>ESP32 · C++ · Python · TensorFlow · TFLite Micro</b></sub>
+    <td width="340" valign="middle">
+      <a href="https://github.com/roukaiafadla/fake-news-ctthro-koa"><img src="assets/fake-news.png" width="320" alt="Test F1 by method"></a>
     </td>
-    <td width="50%" valign="top">
-      <h4> <a href="https://github.com/roukaiafadla/plantcare">PlantCare</a></h4>
-      End-to-end IoT irrigation system. ESP32 firmware samples soil and climate data, publishing JSON over MQTT. Engineered fail-safe local auto-watering logic and built the Node.js/MongoDB backend with a live WebSocket dashboard. 
-      <br/><br/>
-      <sub><b>ESP32 · MQTT · Node.js · WebSocket · MongoDB</b></sub>
+    <td valign="middle">
+      <h4><a href="https://github.com/roukaiafadla/fake-news-ctthro-koa">Fake news detection with game-based metaheuristics</a></h4>
+      Tuned SVM and XGBoost with two recent metaheuristics on the multimodal FineFake dataset: 30 paired runs per method, with proper statistics. The search won on validation but not on the test set, and an untuned SVM was the best model (macro-F1 0.781). The data also contains a platform shortcut worth 73.1 % accuracy.
+      <br><br>
+      <sub>Python · scikit-learn · XGBoost · NumPy · CLIP</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4> <a href="https://github.com/roukaiafadla/smart-parking">Smart Parking</a></h4>
-      Distributed access-control system integrating Raspberry Pi 4, Arduino, Flask, and MongoDB. Led hardware integration and integrated a two-stage computer vision pipeline (YOLOv12 ONNX + EasyOCR) for real-time plate recognition.
-      <br/><br/>
-      <sub><b>Raspberry Pi · Arduino · Python · Flask · OpenCV</b></sub>
+    <td width="340" valign="middle">
+      <a href="https://github.com/roukaiafadla/smart-parking"><img src="assets/smart-parking.jpg" width="320" alt="Smart Parking prototype"></a>
     </td>
-    <td width="50%" valign="top">
-      <h4> <a href="https://github.com/roukaiafadla/ml-lab">ml-lab</a></h4>
-      Implemented linear and logistic regression from scratch using NumPy (vectorized gradient descent, analytic gradients verified against finite differences). Built reproducible experiments with pytest and CI.
-      <br/><br/>
-      <sub><b>Python · NumPy · scikit-learn · pytest</b></sub>
+    <td valign="middle">
+      <h4><a href="https://github.com/roukaiafadla/smart-parking">Smart Parking</a></h4>
+      The barrier opens only if the RFID badge and the license plate (YOLOv12 + EasyOCR) both match. Fail-safe exit, MQ-2 fire detection with email alerts, Flask and MongoDB admin dashboard. I led hardware integration and plate recognition. Team of 4.
+      <br><br>
+      <sub>Raspberry Pi · Arduino · Flask · MongoDB · OpenCV</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" valign="middle">
+      <a href="https://github.com/roukaiafadla/plantcare"><img src="assets/plantcare.jpg" width="320" alt="PlantCare prototype"></a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://github.com/roukaiafadla/plantcare">PlantCare</a></h4>
+      ESP32 sensing, MQTT, a Node.js and MongoDB backend and a live WebSocket dashboard. The watering decision runs on the ESP32, so the pump works even if the backend is down. Solo project.
+      <br><br>
+      <sub>ESP32 · MQTT · Node.js · WebSocket · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" valign="middle">
+      <a href="https://github.com/roukaiafadla/iot-intrusion-detection-ml"><img src="assets/intrusion.png" width="320" alt="Test F1 of the four models in the Shiny app"></a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://github.com/roukaiafadla/iot-intrusion-detection-ml">Intrusion detection in network traffic</a></h4>
+      KNN and a decision tree on UNSW-NB15, K-means and DBSCAN on N-BaIoT, deployed in an R Shiny app. Removing the 41 % of rows that were duplicates or conflicting changed the problem; preprocessing mattered more than the algorithm. Team of 3.
+      <br><br>
+      <sub>R · caret · rpart · dbscan · Shiny</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="340" valign="middle">
+      <a href="https://github.com/roukaiafadla/tinyml-env-anomaly"><img src="assets/tinyml.jpg" width="320" alt="TinyML prototype"></a>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://github.com/roukaiafadla/tinyml-env-anomaly">TinyML anomaly detection on ESP32</a></h4>
+      Unsupervised autoencoder (101 parameters, 3.4 KB after INT8 conversion) for indoor temperature, humidity and motion, with a checksummed flash logger. Training and conversion are done; on-device inference and labeled evaluation are next.
+      <br><br>
+      <sub>ESP32 · C++ · Python · TensorFlow Lite</sub>
     </td>
   </tr>
 </table>
 
----
+## Design
 
-###  Tech Stack
+UI/UX, brand and graphic design. Full case studies on [Behance](https://www.behance.net/fadlarekia).
 
-**Embedded & IoT**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,linux" />
-</p>
+<!--
+Add 3 design thumbnails here once you have them (same size):
+<table>
+  <tr>
+    <td><a href="https://www.behance.net/fadlarekia"><img src="assets/design-1.png" width="320" alt="Waraq"></a></td>
+    <td><a href="https://www.behance.net/fadlarekia"><img src="assets/design-2.png" width="320" alt=""></a></td>
+    <td><a href="https://www.behance.net/fadlarekia"><img src="assets/design-3.png" width="320" alt=""></a></td>
+  </tr>
+</table>
+-->
 
-**AI & Data**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" />
-</p>
+## Tools
 
-**Backend & Web**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,react,mongodb,sqlite" />
-</p>
-
-**Tools & Design**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,ps,ai" />
-</p>
-
----
-
-###  Additional Projects (Full-Stack & Applied AI)
-
-- **[Wassit](https://github.com/roukaiafadla/wassit):** AI-assisted hyperlocal marketplace built with React, Node.js, and MongoDB. Integrated Google Gemini API for AI-assisted job posting and Socket.io for real-time feeds. ([Live demo](https://wassit-omega.vercel.app/))
-- **[Shaghaf](https://github.com/roukaiafadla/shaghaf):** MERN community platform featuring JWT authentication, Cloudinary uploads, and Google Gemini API for AI image understanding. ([Live demo](https://shaghaf-sigma.vercel.app))
-
----
-
-###  GitHub Stats
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=roukaiafadla&hide_border=true&show_icons=true&title_color=1F3A5F&icon_color=C48B80&text_color=555555&bg_color=00000000" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roukaiafadla&layout=compact&hide_border=true&title_color=1F3A5F&text_color=555555&bg_color=00000000" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:C48B80&height=100&section=footer" />
-</p>
+- **Embedded:** ESP32, Arduino, Raspberry Pi, C/C++, MQTT, TensorFlow Lite
+- **ML:** Python, NumPy, scikit-learn, XGBoost, TensorFlow, OpenCV, R
+- **Web:** Node.js, Express, Flask, React, MongoDB
+- **Design:** Figma, Photoshop, Illustrator
